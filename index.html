@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>החיים הטובים - הכשרת יוצרי וידאו ב-AI | אריאל איזנשטט</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Heebo', sans-serif;
+            background-color: #050505;
+            color: #f3f4f6;
+            padding-bottom: 80px; /* Space for sticky CTA on mobile */
+        }
+        @media (min-width: 768px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+        .text-gold {
+            color: #FFD700;
+        }
+        .bg-gold {
+            background-color: #FFD700;
+        }
+        .btn-glow {
+            box-shadow: 0 0 15px rgba(220, 38, 38, 0.7);
+            transition: all 0.3s ease;
+        }
+        .btn-glow:hover {
+            box-shadow: 0 0 25px rgba(220, 38, 38, 1);
+            transform: scale(1.05);
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #FFD700, #FDB931);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .check-icon {
+            color: #4ade80; /* Green-400 */
+        }
+        
+        /* Pulse Animation for Sticky Button */
+        @keyframes pulse-gold {
+            0% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(220, 38, 38, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0); }
+        }
+        .animate-pulse-glow {
+            animation: pulse-gold 2s infinite;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Top Bar -->
+    <div class="bg-red-600 text-white text-center py-2 text-sm font-bold tracking-wider sticky top-0 z-50 shadow-lg">
+        🔥 מחיר השקה מיוחד - נותרו 7 מקומות אחרונים!
+    </div>
+
+    <!-- Hero Section -->
+    <header class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28">
+        <div class="container mx-auto px-4 text-center max-w-4xl">
+            <span class="inline-block py-1 px-3 rounded-full bg-yellow-500/10 border border-yellow-500/30 text-yellow-400 text-sm font-semibold mb-6">
+                תוכנית ההכשרה המקיפה בישראל
+            </span>
+            <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6">
+                להפוך ליוצר וידאו <span class="gradient-text">מטורף עם AI</span><br>
+                ולהתחיל לחיות את "החיים הטובים"
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-10 font-light max-w-2xl mx-auto">
+                הצטרפו למהפכה עם אריאל איזנשטט: 3 קורסים מקיפים, ליווי אישי צמוד וכלים שיהפכו אתכם למכונת תוכן בלתי ניתנת לעצירה.
+            </p>
+
+            <!-- Hero Image Replacement -->
+            <div class="relative w-full max-w-3xl mx-auto aspect-video bg-gray-900 rounded-2xl shadow-2xl border border-gray-800 mb-12 overflow-hidden group">
+                <img src="https://i.ibb.co/8g02nJch/IMG-2478.jpg" alt="אריאל איזנשטט - החיים הטובים" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                <!-- Subtle overlay for depth -->
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-60 pointer-events-none"></div>
+            </div>
+
+            <a href="#offer" class="inline-block bg-red-600 hover:bg-red-700 text-white text-xl md:text-2xl font-bold py-4 px-12 rounded-full btn-glow transform transition">
+                כן! אני רוצה גישה מיידית להכשרה >>
+            </a>
+            <p class="mt-4 text-gray-500 text-sm">גישה מיידית | תשלום מאובטח | 100% אחריות</p>
+        </div>
+    </header>
+
+    <!-- The Problem / Opportunity -->
+    <section class="py-16 bg-gray-900/50 border-y border-gray-800">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">העולם מתחלק לשניים:</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start bg-gray-800/50 p-4 rounded-lg border-r-4 border-red-500">
+                            <div class="mr-4">
+                                <h3 class="font-bold text-lg text-red-400">אלו שנשארים מאחור</h3>
+                                <p class="text-gray-400 text-sm">נאבקים עם תוכנות עריכה מסובכות, משלמים הון לפרילנסרים, ושורפים שעות על יצירת סרטון אחד בודד.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start bg-gray-800/50 p-4 rounded-lg border-r-4 border-green-500">
+                            <div class="mr-4">
+                                <h3 class="font-bold text-lg text-green-400">אלו שחיים את "החיים הטובים"</h3>
+                                <p class="text-gray-400 text-sm">מייצרים תוכן ויראלי בלחיצת כפתור, שולטים בכלי ה-AI החדשים ביותר, ומפנים זמן למה שבאמת חשוב.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center md:text-right">
+                    <h3 class="text-2xl font-bold mb-4">הגיע הזמן לבחור צד.</h3>
+                    <p class="text-gray-300 leading-relaxed mb-6">
+                        בעידן החדש, לא החזק שורד – אלא המהיר והיצירתי ביותר. התוכנית שלנו נבנתה במיוחד כדי לקחת אתכם מאפס ל-100, גם אם אין לכם רקע טכני בכלל.
+                    </p>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-center"><i class="fas fa-check text-gold ml-2"></i> בלי ידע קודם בעריכה</li>
+                        <li class="flex items-center"><i class="fas fa-check text-gold ml-2"></i> בלי ציוד יקר (מספיק מחשב פשוט)</li>
+                        <li class="flex items-center"><i class="fas fa-check text-gold ml-2"></i> תוצאות מיידיות מהשיעור הראשון</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Curriculum (The Offer) -->
+    <section class="py-20" id="curriculum">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-black mb-4">מה מחכה לכם בפנים?</h2>
+                <p class="text-xl text-gold">3 קורסים דיגיטליים מקיפים + חבילת בונוסים מטורפת</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Course 1 -->
+                <div class="glass-card p-8 rounded-2xl relative hover:-translate-y-2 transition duration-300">
+                    <div class="absolute -top-4 right-8 bg-blue-600 text-white px-4 py-1 rounded-full text-sm font-bold shadow-lg">קורס 1</div>
+                    <div class="h-12 w-12 bg-blue-500/20 rounded-lg flex items-center justify-center mb-6 text-blue-400">
+                        <i class="fas fa-robot text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">יצירת וידאו ב-AI</h3>
+                    <p class="text-gray-400 text-sm mb-4">השליטה המלאה בכלים הכי חמים בשוק. מ-Sora ועד Runway.</p>
+                    <ul class="text-sm space-y-2 text-gray-300">
+                        <li class="flex items-start"><span class="text-blue-500 ml-2">●</span> יצירת סרטונים מטקסט בלבד</li>
+                        <li class="flex items-start"><span class="text-blue-500 ml-2">●</span> אנימציות והנפשת תמונות</li>
+                        <li class="flex items-start"><span class="text-blue-500 ml-2">●</span> עדכונים שוטפים על כל כלי חדש</li>
+                    </ul>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="glass-card p-8 rounded-2xl relative border-yellow-500/30 shadow-[0_0_20px_rgba(255,215,0,0.1)] hover:-translate-y-2 transition duration-300">
+                    <div class="absolute -top-4 right-8 bg-yellow-600 text-white px-4 py-1 rounded-full text-sm font-bold shadow-lg">קורס 2</div>
+                    <div class="h-12 w-12 bg-yellow-500/20 rounded-lg flex items-center justify-center mb-6 text-yellow-400">
+                        <i class="fas fa-lightbulb text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">חשיבה מקורית ויצירתית</h3>
+                    <p class="text-gray-400 text-sm mb-4">איך לפרוץ מחסומים יצירתיים ולהביא רעיונות שאף אחד אחר לא חשב עליהם.</p>
+                    <ul class="text-sm space-y-2 text-gray-300">
+                        <li class="flex items-start"><span class="text-yellow-500 ml-2">●</span> פיתוח ה"שריר היצירתי"</li>
+                        <li class="flex items-start"><span class="text-yellow-500 ml-2">●</span> סטוריטלינג ויזואלי</li>
+                        <li class="flex items-start"><span class="text-yellow-500 ml-2">●</span> בידול מהמתחרים</li>
+                    </ul>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="glass-card p-8 rounded-2xl relative hover:-translate-y-2 transition duration-300">
+                    <div class="absolute -top-4 right-8 bg-purple-600 text-white px-4 py-1 rounded-full text-sm font-bold shadow-lg">קורס 3</div>
+                    <div class="h-12 w-12 bg-purple-500/20 rounded-lg flex items-center justify-center mb-6 text-purple-400">
+                        <i class="fas fa-chart-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">שיווק אפקטיבי בעידן החדש</h3>
+                    <p class="text-gray-400 text-sm mb-4">לא מספיק ליצור וידאו יפה, צריך לדעת איך הוא מביא כסף ולקוחות.</p>
+                    <ul class="text-sm space-y-2 text-gray-300">
+                        <li class="flex items-start"><span class="text-purple-500 ml-2">●</span> אסטרטגיות שיווק מודרניות</li>
+                        <li class="flex items-start"><span class="text-purple-500 ml-2">●</span> ויראליות ברשתות חברתיות</li>
+                        <li class="flex items-start"><span class="text-purple-500 ml-2">●</span> המרה מצפייה לרכישה</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section (New) -->
+    <section class="py-16 bg-gray-900 border-t border-gray-800">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">מה הבוגרים אומרים?</h2>
+                <p class="text-gray-400">אל תקשיבו רק לנו, תקשיבו לאנשים שכבר חיים את החלום</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-800 p-6 rounded-xl border border-gray-700">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gray-600 rounded-full mr-3 ml-3 overflow-hidden">
+                             <!-- Placeholder avatar -->
+                             <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="User" />
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white">דניאל כהן</h4>
+                            <p class="text-xs text-gray-400">יוצר תוכן עצמאי</p>
+                        </div>
+                        <div class="mr-auto text-yellow-400 text-xs">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm italic">"חשבתי שזה יהיה מסובך מדי בשבילי. תוך יומיים יצרתי סרטון שקיבל 50 אלף צפיות בטיקטוק. אריאל מסביר הכל בגובה העיניים."</p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-800 p-6 rounded-xl border border-gray-700">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gray-600 rounded-full mr-3 ml-3 overflow-hidden">
+                             <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah" alt="User" />
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white">שרון לוי</h4>
+                            <p class="text-xs text-gray-400">בעלת עסק לאימון</p>
+                        </div>
+                        <div class="mr-auto text-yellow-400 text-xs">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm italic">"הייתי מוציאה אלפי שקלים בחודש על עורכים. היום אני עושה את זה לבד ב-10 דקות ביום. הקורס הזה החזיר את ההשקעה תוך שבוע."</p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-800 p-6 rounded-xl border border-gray-700">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gray-600 rounded-full mr-3 ml-3 overflow-hidden">
+                             <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Jack" alt="User" />
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white">עומר פרידמן</h4>
+                            <p class="text-xs text-gray-400">סטודנט</p>
+                        </div>
+                        <div class="mr-auto text-yellow-400 text-xs">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm italic">"לא היה לי שום ידע קודם. הכלים שלמדתי כאן פשוט פסיכיים. הקהילה בוואטסאפ מדהימה ועוזרת בכל שאלה."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bonuses Section -->
+    <section class="py-16 bg-gradient-to-b from-gray-900 to-black">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl font-bold text-center mb-10">וזה לא הכל... קבלו את <span class="text-gold">הבונוסים הבלעדיים</span></h2>
+            
+            <div class="space-y-4">
+                <!-- Bonus 1 -->
+                <div class="flex flex-col md:flex-row items-center bg-gray-800 rounded-xl p-6 border border-gray-700">
+                    <div class="text-4xl mr-0 md:ml-6 mb-4 md:mb-0">🤝</div>
+                    <div class="text-center md:text-right flex-1">
+                        <h3 class="text-xl font-bold text-white mb-2">ליווי אישי מלא – VIP</h3>
+                        <p class="text-gray-400 text-sm">אנחנו לא משאירים אתכם לבד. זמינות בטלפון, בוואטסאפ ואפילו שיחות זום אישיות כדי לוודא שאתם מצליחים.</p>
+                    </div>
+                    <div class="bg-gray-700 px-3 py-1 rounded text-xs text-gray-300 mt-4 md:mt-0 whitespace-nowrap">שווי: 1,500 ₪</div>
+                </div>
+
+                <!-- Bonus 2 -->
+                <div class="flex flex-col md:flex-row items-center bg-gray-800 rounded-xl p-6 border border-gray-700">
+                    <div class="text-4xl mr-0 md:ml-6 mb-4 md:mb-0">🚀</div>
+                    <div class="text-center md:text-right flex-1">
+                        <h3 class="text-xl font-bold text-white mb-2">תוכנית אסטרטגית מותאמת אישית</h3>
+                        <p class="text-gray-400 text-sm">נבנה יחד תוכנית פעולה מותאמת בדיוק לצרכים של העסק או המותג האישי שלכם.</p>
+                    </div>
+                    <div class="bg-gray-700 px-3 py-1 rounded text-xs text-gray-300 mt-4 md:mt-0 whitespace-nowrap">שווי: 1,200 ₪</div>
+                </div>
+
+                <!-- Bonus 3 -->
+                <div class="flex flex-col md:flex-row items-center bg-gray-800 rounded-xl p-6 border border-gray-700">
+                    <div class="text-4xl mr-0 md:ml-6 mb-4 md:mb-0">👥</div>
+                    <div class="text-center md:text-right flex-1">
+                        <h3 class="text-xl font-bold text-white mb-2">קהילת הוואטסאפ הסגורה</h3>
+                        <p class="text-gray-400 text-sm">נטוורקינג, תמיכה מחברים, ושיתוף יצירות בקבוצה תומכת ומפרגנת.</p>
+                    </div>
+                    <div class="bg-gray-700 px-3 py-1 rounded text-xs text-gray-300 mt-4 md:mt-0 whitespace-nowrap">לא יסולא בפז</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About the Lecturer Section -->
+    <section class="py-16 bg-black border-t border-gray-800">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="flex flex-col md:flex-row items-center gap-8 glass-card p-8 rounded-3xl border border-gray-700">
+                <!-- Avatar / Image Placeholder -->
+                <div class="w-32 h-32 md:w-48 md:h-48 flex-shrink-0 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full border-4 border-gold/50 flex items-center justify-center shadow-xl overflow-hidden relative">
+                     <img src="https://scontent.ftlv6-1.fna.fbcdn.net/v/t39.30808-6/504640488_122175268328377952_2423199836187468606_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=wGdLYsfIiA4Q7kNvwF2Sdgh&_nc_oc=Adn1QtEAzmvXwqpJkmWG3cAeDEHVT1-JFaLnW5puqm95-PY_icpdsc9IKCSF4D-B8IU&_nc_zt=23&_nc_ht=scontent.ftlv6-1.fna&_nc_gid=fFPEvchEJGnilP46H6B8FA&oh=00_AfhqOjjhp3oHSe6uJx2Q-ZRCO5cymO77NA9DldFfRJdPHQ&oe=6930C23E" alt="אריאל איזנשטט" class="w-full h-full object-cover">
+                </div>
+                
+                <div class="text-center md:text-right flex-1">
+                    <h2 class="text-3xl font-bold mb-2 text-white">נעים להכיר, <span class="text-gold">אריאל איזנשטט</span></h2>
+                    <p class="text-red-500 font-bold mb-4 tracking-wide text-lg">הבעלים של PixMind Studio</p>
+                    <p class="text-gray-300 leading-relaxed mb-4">
+                        אני הבעלים של PixMind Studio - סטודיו מוביל ליצירת פרסומות וסרטונים שעובד עם החברות, המותגים והארגונים הגדולים ביותר במדינה.
+                    </p>
+                    <p class="text-gray-300 leading-relaxed">
+                        מעבר לעשייה בסטודיו, אני יוצר תוכן ומרצה על בינה מלאכותית ווידאו, וחי את העולם הזה יום-יום. בתוכנית הזו ארזתי עבורכם את כל הידע והניסיון שלי כדי שתוכלו לקפוץ למים העמוקים וליצור תוצאות מדהימות.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer & Price Section -->
+    <section id="offer" class="py-20 relative overflow-hidden">
+        <!-- Glow effects -->
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-red-600/20 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="container mx-auto px-4 max-w-3xl relative z-10 text-center">
+            <div class="glass-card p-8 md:p-12 rounded-3xl border-2 border-gold/30 shadow-2xl">
+                <h2 class="text-3xl md:text-4xl font-black mb-2">ההצטרפות לתוכנית "החיים הטובים"</h2>
+                <p class="text-gray-400 mb-6">כל הכלים, הידע והתמיכה שאתם צריכים כדי לפרוץ</p>
+
+                <!-- Countdown Timer (New) -->
+                <div class="mb-8 bg-red-900/20 border border-red-500/30 rounded-xl p-4 max-w-md mx-auto">
+                    <p class="text-red-400 font-bold text-sm mb-2 uppercase tracking-widest">ההצעה מסתיימת בעוד:</p>
+                    <div class="flex justify-center gap-4 text-white font-mono" id="countdown">
+                        <div class="text-center"><span class="block text-3xl font-bold bg-gray-800 rounded p-2 min-w-[50px]" id="hours">00</span><span class="text-xs text-gray-500">שעות</span></div>
+                        <div class="text-3xl font-bold py-2">:</div>
+                        <div class="text-center"><span class="block text-3xl font-bold bg-gray-800 rounded p-2 min-w-[50px]" id="minutes">00</span><span class="text-xs text-gray-500">דקות</span></div>
+                        <div class="text-3xl font-bold py-2">:</div>
+                        <div class="text-center"><span class="block text-3xl font-bold bg-gray-800 rounded p-2 min-w-[50px]" id="seconds">00</span><span class="text-xs text-gray-500">שניות</span></div>
+                    </div>
+                </div>
+
+                <div class="flex justify-center items-center mb-6">
+                    <div class="text-gray-500 text-2xl line-through ml-4 font-light">4,800 ₪</div>
+                    <div class="text-6xl md:text-7xl font-black text-white tracking-tighter">1,000 <span class="text-2xl font-normal text-gray-300">₪</span></div>
+                </div>
+                
+                <div class="bg-red-900/30 text-red-400 inline-block px-4 py-1 rounded mb-8 text-sm font-bold border border-red-900/50">
+                    מחיר טרום השקה - לזמן מוגבל בלבד
+                </div>
+
+                <ul class="text-right space-y-3 mb-10 max-w-md mx-auto text-gray-300">
+                    <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> 3 קורסים דיגיטליים מלאים</li>
+                    <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> ליווי אישי (טלפון/זום/וואטסאפ)</li>
+                    <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> עדכונים שוטפים לכל החיים</li>
+                    <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> קבוצת קהילה סגורה</li>
+                </ul>
+
+                <a href="https://pay.grow.link/3bc632889d2b8426a462dead96c048e7-MjYzOTg0Ng" target="_blank" class="block w-full bg-gradient-to-r from-red-600 to-red-500 hover:from-red-500 hover:to-red-400 text-white text-2xl font-bold py-5 px-8 rounded-xl shadow-lg transform transition hover:scale-[1.02] btn-glow">
+                    אני רוצה להירשם עכשיו! 🚀
+                </a>
+                <p class="mt-4 text-xs text-gray-500">מספר המקומות בהשקה מוגבל כדי שנוכל לתת יחס אישי לכולם.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 bg-gray-900">
+        <div class="container mx-auto px-4 max-w-3xl">
+            <h2 class="text-3xl font-bold text-center mb-10">שאלות נפוצות</h2>
+            <div class="space-y-4">
+                <details class="group bg-black p-4 rounded-lg cursor-pointer">
+                    <summary class="flex justify-between items-center font-medium list-none text-white">
+                        <span>האם צריך ידע קודם בעריכה או במחשבים?</span>
+                        <span class="transition group-open:rotate-180">
+                            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <p class="text-gray-400 mt-3 text-sm leading-relaxed">ממש לא. התוכנית בנויה מאפס ומתאימה לכל אחד, גם אם אתם חוששים מטכנולוגיה. אנחנו נלמד אתכם הכל צעד אחר צעד.</p>
+                </details>
+
+                <details class="group bg-black p-4 rounded-lg cursor-pointer">
+                    <summary class="flex justify-between items-center font-medium list-none text-white">
+                        <span>האם אני צריך מחשב חזק?</span>
+                        <span class="transition group-open:rotate-180">
+                            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <p class="text-gray-400 mt-3 text-sm leading-relaxed">לא. רוב כלי ה-AI עובדים בענן (על השרתים של החברות), כך שכל מחשב ממוצע ואפילו טאבלט יכולים להספיק כדי ליצור תוצרים מדהימים.</p>
+                </details>
+
+                <details class="group bg-black p-4 rounded-lg cursor-pointer">
+                    <summary class="flex justify-between items-center font-medium list-none text-white">
+                        <span>מה כולל הליווי האישי?</span>
+                        <span class="transition group-open:rotate-180">
+                            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <p class="text-gray-400 mt-3 text-sm leading-relaxed">אנחנו זמינים עבורכם לכל שאלה בוואטסאפ, בשיחות טלפון ואם צריך - גם נפתח זום ונראה לכם בדיוק על המסך איפה ללחוץ.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-8 border-t border-gray-800 text-center">
+        <div class="container mx-auto px-4">
+            <p class="text-gray-500 text-sm mb-2">© 2025 החיים הטובים - כל הזכויות שמורות לאריאל איזנשטט.</p>
+            <div class="flex justify-center space-x-4 space-x-reverse text-sm text-gray-600">
+                <a href="#" class="hover:text-white">תקנון</a>
+                <span>|</span>
+                <a href="#" class="hover:text-white">מדיניות פרטיות</a>
+                <span>|</span>
+                <a href="#" class="hover:text-white">יצירת קשר</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile CTA (New) -->
+    <div class="fixed bottom-0 left-0 w-full bg-black/90 backdrop-blur-md border-t border-red-600 p-4 z-50 md:hidden shadow-[0_-5px_20px_rgba(220,38,38,0.3)]">
+        <a href="https://pay.grow.link/3bc632889d2b8426a462dead96c048e7-MjYzOTg0Ng" class="block w-full bg-red-600 text-white text-center py-3 rounded-lg font-bold text-lg animate-pulse-glow">
+            אני רוצה להצטרף במחיר השקה! <i class="fas fa-arrow-left mr-2"></i>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Countdown Timer Script
+        // Set the date we're counting down to (24 hours from now for demo purposes)
+        const countDownDate = new Date().getTime() + (24 * 60 * 60 * 1000); 
+
+        const x = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = countDownDate - now;
+
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            // Add leading zeros
+            document.getElementById("hours").innerHTML = hours < 10 ? "0" + hours : hours;
+            document.getElementById("minutes").innerHTML = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerHTML = seconds < 10 ? "0" + seconds : seconds;
+
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("countdown").innerHTML = "EXPIRED";
+            }
+        }, 1000);
+    </script>
+
+</body>
+</html>
